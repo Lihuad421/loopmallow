@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f8f5fc" />
+    <meta
+      name="description"
+      content="在浏览器里听见自己的灵感。六轨音乐工作站，锁住音符或留白，让本地小模型补写，再用盲听决定去留。"
+    />
+    <link rel="icon" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Loopmallow 糖拍 · 随身音乐工作站</title>
+  </head>
+  <body>
+    <div id="app"><p class="boot">糖拍 · 正在装好乐器…</p></div>
+    <input type="file" accept=".json,.mid,.midi,application/json,audio/midi" id="file" hidden />
+    <dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+    <div id="toast" role="status"></div>
+    <noscript>需要支持 JavaScript 与 Web Audio 的浏览器。</noscript>
+    <script type="module" src="./desk.js"></script>
+  </body>
+</html>
