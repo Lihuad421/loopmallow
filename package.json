@@ -1,0 +1,16 @@
+{
+  "name": "loopmallow",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "A local masked score Transformer, pocket synthesizer and blind audition room.",
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test",
+    "evaluate": "node cli.js evaluate"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
